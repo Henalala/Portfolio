@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Henok Tsegaye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+   <header class="navbar">
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Day Mode">
+      ☀️
+    </button>
+  </header>
+
+
+  <!-- Main Content -->
+  <main class="page-container">
+    <h1 class="page-title">Skills &amp; Tools</h1>
+
+    <!-- Category Filter Buttons -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="programming">Programming</button>
+      <button class="filter-btn" data-filter="office">Office</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+      <button class="filter-btn" data-filter="database">Databases</button>
+    </div>
+
+    <!-- 1. Programming Languages -->
+    <section class="section-block skill-section" data-category="programming">
+      <h2 class="section-title">Programming Languages</h2>
+      <div class="skills-grid">
+
+        <div class="card skill-card">
+          <img src="images/C++.png" alt="C++ Logo" class="skill-logo" />
+          <h3>C++</h3>
+          <p>Object-oriented programming, memory management, and core algorithms.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/java.png" alt="Java Logo" class="skill-logo" />
+          <h3>Java</h3>
+          <p>Desktop applications with JavaFX/Swing, OOP, and backend logic.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/HTML.jpg" alt="HTML & CSS Logo" class="skill-logo" />
+          <h3>HTML5 &amp; CSS3</h3>
+          <p>Semantic page structure, responsive layouts, and modern styling.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/JS.jpg" alt="JavaScript Logo" class="skill-logo" />
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, interactive UI behavior, and client-side logic.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. Basic Computer Skills -->
+    <section class="section-block skill-section" data-category="office">
+      <h2 class="section-title">Basic Computer Skills</h2>
+      <div class="skills-grid">
+
+        <div class="card skill-card">
+          <img src="images/Word.png" alt="Microsoft Word Logo" class="skill-logo" />
+          <h3>Microsoft Word</h3>
+          <p>Professional documentation, formatting, and academic/project reports.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/Excel.jpg" alt="Microsoft Excel Logo" class="skill-logo" />
+          <h3>Microsoft Excel</h3>
+          <p>Spreadsheets, formulas, data organization, and basic analysis.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/Powerpoint.jpg" alt="Microsoft PowerPoint Logo" class="skill-logo" />
+          <h3>Microsoft PowerPoint</h3>
+          <p>Clean slide decks and visual presentations for project pitches.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/access.png" alt="Microsoft Access Logo" class="skill-logo" />
+          <h3>Microsoft Access</h3>
+          <p>Relational tables, forms, queries, and small-scale database tracking.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Design & Creative Software -->
+    <section class="section-block skill-section" data-category="design">
+      <h2 class="section-title">Design &amp; Creative Software</h2>
+      <div class="skills-grid">
+
+        <div class="card skill-card">
+          <img src="images/PS.jpg" alt="Adobe Photoshop Logo" class="skill-logo" />
+          <h3>Adobe Photoshop</h3>
+          <p>Image editing, retouching, and promotional graphic composition.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/AI.png" alt="Adobe Illustrator Logo" class="skill-logo" />
+          <h3>Adobe Illustrator</h3>
+          <p>Vector graphics, custom brand logos, and scalable illustrations.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/ID.png" alt="Adobe InDesign Logo" class="skill-logo" />
+          <h3>Adobe InDesign</h3>
+          <p>Multi-page layouts, posters, and print-ready document design.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/figma.jpg" alt="Figma Logo" class="skill-logo" />
+          <h3>Figma</h3>
+          <p>UI/UX wireframing, interface prototypes, and web layout planning.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Database Software -->
+    <section class="section-block skill-section" data-category="database">
+      <h2 class="section-title">Database Software</h2>
+      <div class="skills-grid">
+
+        <div class="card skill-card">
+          <img src="images/sql.png" alt="MySQL Logo" class="skill-logo" />
+          <h3>MySQL</h3>
+          <p>Relational database design, SQL queries, and Java/web integration.</p>
+        </div>
+
+        <div class="card skill-card">
+          <img src="images/oracle.png" alt="Oracle Server Logo" class="skill-logo" />
+          <h3>Oracle Server</h3>
+          <p>Enterprise database management, schemas, and structured querying.</p>
+        </div>
+<div class="card skill-card">
+          <img src="images/MG.png" alt="Oracle Server Logo" class="skill-logo" />
+          <h3>Mongo DB</h3>
+          <p>Enterprise database management, schemas, and structured querying.</p>
+        </div>
+        
+        
+        
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 Henok Tsegaye. All rights reserved.</p>
+
+      
+
+      <div class="footer-links">
+        <a href="https://github.com/Henalala" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:henoktsegaye90@gmail.com">Gmail</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
