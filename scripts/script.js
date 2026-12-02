@@ -23,7 +23,6 @@ themeToggleBtn.addEventListener("click", () => {
   }
 });
 
-
 // === SKILLS PAGE FILTERING ===
 const filterBtns = document.querySelectorAll(".filter-btn");
 const skillSections = document.querySelectorAll(".skill-section");
@@ -39,7 +38,10 @@ if (filterBtns.length > 0) {
 
       // Show or hide sections
       skillSections.forEach((section) => {
-        if (filterValue === "all" || section.getAttribute("data-category") === filterValue) {
+        if (
+          filterValue === "all" ||
+          section.getAttribute("data-category") === filterValue
+        ) {
           section.style.display = "block";
         } else {
           section.style.display = "none";
@@ -64,7 +66,7 @@ if (meetingForm) {
   const messageError = document.getElementById("message-error");
   const formStatus = document.getElementById("form-status");
 
-  const recipientEmail = "your.email@gmail.com"; // Replace with your actual Gmail address
+  const recipientEmail = "henoktsegaye90@gmail.com";
 
   function clearValidation() {
     [nameInput, emailInput, platformInput, messageInput].forEach((el) => {
@@ -87,7 +89,8 @@ if (meetingForm) {
     const messageVal = messageInput.value.trim();
 
     if (nameVal.length < 2) {
-      nameError.textContent = "Please enter your full name (at least 2 characters).";
+      nameError.textContent =
+        "Please enter your full name (at least 2 characters).";
       nameInput.classList.add("invalid");
       isValid = false;
     }
@@ -106,7 +109,8 @@ if (meetingForm) {
     }
 
     if (messageVal.length < 10) {
-      messageError.textContent = "Please write a short message (at least 10 characters).";
+      messageError.textContent =
+        "Please write a short message (at least 10 characters).";
       messageInput.classList.add("invalid");
       isValid = false;
     }
@@ -116,12 +120,15 @@ if (meetingForm) {
       return;
     }
 
-    const subject = encodeURIComponent(`Online Meeting Request (${platformVal}) from ${nameVal}`);
+    const subject = encodeURIComponent(
+      `Online Meeting Request (${platformVal}) from ${nameVal}`,
+    );
     const body = encodeURIComponent(
-      `Name: ${nameVal}\nEmail: ${emailVal}\nPreferred Platform: ${platformVal}\n\nMessage:\n${messageVal}`
+      `Name: ${nameVal}\nEmail: ${emailVal}\nPreferred Platform: ${platformVal}\n\nMessage:\n${messageVal}`,
     );
 
-    formStatus.textContent = "Validation passed! Opening your email app to send the meeting request...";
+    formStatus.textContent =
+      "Validation passed! Opening your email app to send the meeting request...";
     window.location.href = `mailto:${recipientEmail}?subject=${subject}&body=${body}`;
   });
 
@@ -151,4 +158,3 @@ if (menuToggleBtn && navLinksMenu) {
     });
   });
 }
-

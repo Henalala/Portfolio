@@ -1,168 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | Henok Tsegaye</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles/style.css" />
-</head>
-<body>
-
-  <!-- Navigation -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Henok Tsegaye</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
     <header class="navbar">
-    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-      ☰
-    </button>
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle Navigation Menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
 
-    <nav id="nav-links" class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="skills.html">Skills</a>
-      <a href="projects.html">Projects</a>
-      <a href="services.html">Services</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+      <nav id="nav-links" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
-    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Day Mode">
-      ☀️
-    </button>
-  </header>
+      <button
+        id="theme-toggle"
+        class="theme-btn"
+        aria-label="Toggle Dark/Day Mode"
+      >
+        ☀️
+      </button>
+    </header>
 
+    <!-- Main Content -->
+    <main class="page-container">
+      <h1 class="page-title">Contact &amp; Online Meeting</h1>
 
-  <!-- Main Content -->
-  <main class="page-container">
-    <h1 class="page-title">Contact &amp; Online Meeting</h1>
+      <div class="contact-layout">
+        <!-- Left: Validated Online Meeting Form Card -->
+        <div class="card contact-form-card">
+          <h2 class="contact-heading">Request an Online Meeting</h2>
+          <p class="contact-subtext">
+            Fill in your details and write a message below. Submitting will
+            validate your inputs and prepare an email to me.
+          </p>
 
-    <div class="contact-layout">
+          <form id="meeting-form" novalidate>
+            <div class="form-group">
+              <label for="visitor-name">Your Name *</label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="name"
+                placeholder="Enter your full name"
+              />
+              <small class="error-msg" id="name-error"></small>
+            </div>
 
-      <!-- Left: Validated Online Meeting Form Card -->
-      <div class="card contact-form-card">
-        <h2 class="contact-heading">Request an Online Meeting</h2>
-        <p class="contact-subtext">
-          Fill in your details and write a message below. Submitting will validate your inputs and prepare an email to me.
-        </p>
+            <div class="form-group">
+              <label for="visitor-email">Your Email *</label>
+              <input
+                type="email"
+                id="visitor-email"
+                name="email"
+                placeholder="you@example.com"
+              />
+              <small class="error-msg" id="email-error"></small>
+            </div>
 
-        <form id="meeting-form" novalidate>
-          <div class="form-group">
-            <label for="visitor-name">Your Name *</label>
-            <input type="text" id="visitor-name" name="name" placeholder="Enter your full name" />
-            <small class="error-msg" id="name-error"></small>
+            <div class="form-group">
+              <label for="meeting-platform">Preferred Online Platform *</label>
+              <select id="meeting-platform" name="platform">
+                <option value="">Select a platform</option>
+                <option value="Google Meet">Google Meet</option>
+                <option value="Zoom">Zoom</option>
+                <option value="Telegram Call">Telegram Call</option>
+                <option value="Discord">Discord</option>
+              </select>
+              <small class="error-msg" id="platform-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="meeting-message">Meeting Details / Message *</label>
+              <textarea
+                id="meeting-message"
+                name="message"
+                rows="4"
+                placeholder="Share what you'd like to discuss and your preferred time..."
+              ></textarea>
+              <small class="error-msg" id="message-error"></small>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary form-submit-btn">
+                Send Meeting Request
+              </button>
+              <button
+                type="reset"
+                id="clear-btn"
+                class="btn-secondary form-clear-btn"
+              >
+                Clear
+              </button>
+            </div>
+
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+
+        <!-- Right: Social & Direct Links Card -->
+        <div class="card social-links-card">
+          <h2 class="contact-heading">
+            Find Me Online Tap The Platform You Prefer
+          </h2>
+          <p class="contact-subtext">
+            Connect with me directly through any of the channels below:
+          </p>
+
+          <div class="social-buttons-list">
+            <a
+              href="https://facebook.com/Henok Tsrgaye Yi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-btn"
+            >
+              <span class="social-icon" aria-hidden="true">f</span>
+              <span class="social-text">
+                <strong>Facebook</strong>
+                <small>facebook.com/Henok Tsegaye Yi</small>
+              </span>
+            </a>
+
+            <a
+              href="https://instagram.com/diye_53"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-btn"
+            >
+              <span class="social-icon" aria-hidden="true">IG</span>
+              <span class="social-text">
+                <strong>Instagram</strong>
+                <small>instagram.com/diye_53</small>
+              </span>
+            </a>
+
+            <a
+              href="https://tiktok.com/@henok47boy1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-btn"
+            >
+              <span class="social-icon" aria-hidden="true">TT</span>
+              <span class="social-text">
+                <strong>TikTok</strong>
+                <small>tiktok.com/@henok47boy1</small>
+              </span>
+            </a>
+
+            <a
+              href="https://t.me/Diye_c"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-btn"
+            >
+              <span class="social-icon" aria-hidden="true">TG</span>
+              <span class="social-text">
+                <strong>Telegram</strong>
+                <small>t.me/@Diye_c</small>
+              </span>
+            </a>
+
+            <a
+              href="https://github.com/Henalala"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link-btn"
+            >
+              <span class="social-icon" aria-hidden="true">GH</span>
+              <span class="social-text">
+                <strong>GitHub</strong>
+                <small>github.com/Henalala</small>
+              </span>
+            </a>
+
+            <a href="mailto:henoktsegaye90@gmail.com" class="social-link-btn">
+              <span class="social-icon" aria-hidden="true">@</span>
+              <span class="social-text">
+                <strong>Email (Gmail)</strong>
+                <small>henoktsegaye90@gmail.com</small>
+              </span>
+            </a>
           </div>
-
-          <div class="form-group">
-            <label for="visitor-email">Your Email *</label>
-            <input type="email" id="visitor-email" name="email" placeholder="you@example.com" />
-            <small class="error-msg" id="email-error"></small>
-          </div>
-
-          <div class="form-group">
-            <label for="meeting-platform">Preferred Online Platform *</label>
-            <select id="meeting-platform" name="platform">
-              <option value="">Select a platform</option>
-              <option value="Google Meet">Google Meet</option>
-              <option value="Zoom">Zoom</option>
-              <option value="Telegram Call">Telegram Call</option>
-              <option value="Discord">Discord</option>
-            </select>
-            <small class="error-msg" id="platform-error"></small>
-          </div>
-
-          <div class="form-group">
-            <label for="meeting-message">Meeting Details / Message *</label>
-            <textarea id="meeting-message" name="message" rows="4" placeholder="Share what you'd like to discuss and your preferred time..."></textarea>
-            <small class="error-msg" id="message-error"></small>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" class="btn-primary form-submit-btn">Send Meeting Request</button>
-            <button type="reset" id="clear-btn" class="btn-secondary form-clear-btn">Clear</button>
-          </div>
-
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-
-      <!-- Right: Social & Direct Links Card -->
-      <div class="card social-links-card">
-        <h2 class="contact-heading">Find Me Online Tap The Platform You Prefer</h2>
-        <p class="contact-subtext">
-          Connect with me directly through any of the channels below:
-        </p>
-
-        <div class="social-buttons-list">
-
-          <a href="https://facebook.com/Henok Tsrgaye Yi" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">f</span>
-            <span class="social-text">
-              <strong>Facebook</strong>
-              <small>facebook.com/Henok Tsegaye Yi</small>
-            </span>
-          </a>
-
-          <a href="https://instagram.com/diye_53" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">IG</span>
-            <span class="social-text">
-              <strong>Instagram</strong>
-              <small>instagram.com/diye_53</small>
-            </span>
-          </a>
-
-          <a href="https://tiktok.com/@henok47boy1" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">TT</span>
-            <span class="social-text">
-              <strong>TikTok</strong>
-              <small>tiktok.com/@henok47boy1</small>
-            </span>
-          </a>
-
-          <a href="https://t.me/Diye_c" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">TG</span>
-            <span class="social-text">
-              <strong>Telegram</strong>
-              <small>t.me/@Diye_c</small>
-            </span>
-          </a>
-
-          <a href="https://github.com/Henalala" target="_blank" rel="noopener noreferrer" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">GH</span>
-            <span class="social-text">
-              <strong>GitHub</strong>
-              <small>github.com/Henalala</small>
-            </span>
-          </a>
-
-          <a href="mailto:henoktsegaye90@gmail.com" class="social-link-btn">
-            <span class="social-icon" aria-hidden="true">@</span>
-            <span class="social-text">
-              <strong>Email (Gmail)</strong>
-              <small>henoktsegaye90@gmail.com</small>
-            </span>
-          </a>
-
-          
         </div>
       </div>
+    </main>
 
-    </div>
-  </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          &copy; 2026 Henok Tsegaye. All rights reserved.
+        </p>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-copy">&copy; 2026 Henok Tsegaye. All rights reserved.</p>
-
-     
-
-      <div class="footer-links">
-        <a href="https://github.com/Henalala" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:your.email@gmail.com">Gmail</a>
+        <div class="footer-links">
+          <a
+            href="https://github.com/Henalala"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a href="mailto:your.email@gmail.com">Gmail</a>
+        </div>
       </div>
-    </div>
-  </footer>
+    </footer>
 
-  <script src="scripts/script.js"></script>
-</body>
+    <script src="scripts/script.js"></script>
+  </body>
 </html>

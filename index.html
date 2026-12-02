@@ -1,69 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Henok Tsegaye | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles/style.css" />
-</head>
-<body class="home-page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Henok Tsegaye | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body class="home-page">
+    <!-- Fixed Right-Side Photo -->
+    <img src="images/My.png" alt="Henok Tsegaye" class="profile-photo" />
 
-  <!-- Fixed Right-Side Photo -->
-  <img src="images/My.png" alt="Henok Tsegaye" class="profile-photo" />
+    <!-- Linear Gradient Fade Overlay -->
+    <div class="hero-gradient"></div>
 
-  <!-- Linear Gradient Fade Overlay -->
-  <div class="hero-gradient"></div>
+    <!-- Navigation -->
+    <header class="navbar">
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle Navigation Menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
 
-      <!-- Navigation -->
-  <header class="navbar">
-    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-      ☰
-    </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
-    <nav id="nav-links" class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="skills.html">Skills</a>
-      <a href="projects.html">Projects</a>
-      <a href="services.html">Services</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+      <button
+        id="theme-toggle"
+        class="theme-btn"
+        aria-label="Toggle Dark/Day Mode"
+      >
+        ☀️
+      </button>
+    </header>
 
-    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Day Mode">
-      ☀️
-    </button>
-  </header>
-
-
-
-  <!-- Hero Content (Left Side) -->
-  <main class="hero-content">
-    <span class="hero-tag">Computer Science &amp; Systems Development</span>
-    <h1 class="hero-name">Henok Tsegaye</h1>
-    <p class="hero-desc">
-      Building clean, reliable software and web experiences. Focused on systems development, backend logic, and thoughtful user interfaces.
-    </p>
-    <div class="hero-actions">
-      <a href="projects.html" class="btn-primary">Want to see My Projects</a>
-      <a href="contact.html" class="btn-secondary">Lets Talk </a>
-    </div>
-  </main>
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="footer-copy">&copy; 2026 Henok Tsegaye. All rights reserved.</p>
-
-
-      <div class="footer-links">
-        <a href="https://github.com/Henalala" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:henoktsegaye90@gmail.com">Gmail</a>
+    <!-- Hero Content (Left Side) -->
+    <main class="hero-content">
+      <span class="hero-tag">Computer Science &amp; Systems Development</span>
+      <h1 class="hero-name">Henok Tsegaye</h1>
+      <p class="hero-desc">
+        Building clean, reliable software and web experiences. Focused on
+        systems development, backend logic, and thoughtful user interfaces.
+      </p>
+      <div class="hero-actions">
+        <a href="projects.html" class="btn-primary">Want to see My Projects</a>
+        <a href="contact.html" class="btn-secondary">Lets Talk </a>
       </div>
-    </div>
-  </footer>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">
+          &copy; 2026 Henok Tsegaye. All rights reserved.
+        </p>
 
-  <script src="scripts/script.js"></script>
-</body>
+        <div class="footer-links">
+          <a
+            href="https://github.com/Henalala"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a href="mailto:henoktsegaye90@gmail.com">Gmail</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+  </body>
 </html>
